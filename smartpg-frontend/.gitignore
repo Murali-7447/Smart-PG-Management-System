@@ -1,0 +1,19 @@
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE / Eclipse / VS Code
+.project
+.settings/
+.vscode/
+.idea/
